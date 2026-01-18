@@ -1,0 +1,14 @@
+networkx
+numpy
+torch
+torch-geometric
+scikit-learn
+pandas
+scipy
+tqdm
+seaborn
+matplotlib
+dill
+graphviz
+pyvis
+plotly
